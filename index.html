@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart To-Do Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚀 Smart To-Do Dashboard</h1>
+
+    <!-- INPUT SECTION -->
+    <div class="input-section">
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+
+        <input type="date" id="taskDate">
+
+        <select id="priority">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+
+        <select id="category">
+            <option>Study</option>
+            <option>Personal</option>
+            <option>Work</option>
+        </select>
+
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <!-- SEARCH -->
+    <input type="text" id="search" placeholder="🔍 Search tasks">
+
+    <!-- FILTERS -->
+    <div class="filters">
+        <button onclick="setFilter('all')">All</button>
+        <button onclick="setFilter('completed')">Completed</button>
+        <button onclick="setFilter('pending')">Pending</button>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="progress-box">
+        <div id="progressBar"></div>
+    </div>
+    <p id="progressText"></p>
+
+    <!-- TASK LIST -->
+    <ul id="taskList"></ul>
+
+    <!-- CHART -->
+    <canvas id="taskChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
